@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clínica Dentista</title>
+
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+<body>
+
+<header>
+    <!-- NAVBAR -->
+    <nav class="fixed top-2 left-1/2 -translate-x-1/2 w-[90%] max-w-4xl z-50 bg-white/20 backdrop-blur-2xl rounded-3xl py-2">
+    
+        <div class="flex justify-between items-center px-6 h-16">
+    
+            <!-- Logo -->
+            <img class="h-26" src="assets/frame1/logo clínica dentista.ico" alt="Logo">
+    
+            <!-- Menu desktop -->
+            <div class="hidden md:flex md:mr-10 space-x-15 text-xl">
+                <a href="#" class="text-white hover:text-violet-400 transform hover:scale-120 hover:-translate-y-1 transition">Início</a>
+                <a href="#" class="text-white hover:text-violet-400 transform hover:scale-120 hover:-translate-y-1 transition">Sobre</a>
+                <a href="#" class="text-white hover:text-violet-400 transform hover:scale-120 hover:-translate-y-1 transition">Serviços</a>
+                <a href="#" class="text-white hover:text-violet-400 transform hover:scale-120 hover:-translate-y-1 transition">Contato</a>
+            </div>
+    
+            <!-- Botão desktop -->
+    
+            <button class=" mb-9 hidden md:block bg-violet-600 text-white  rounded-lg hover:bg-violet-700 transition mt-10 bg-violet-950 text-white border border-violet-400 border-b-4 font-medium overflow-hidden relative px-2 py-2 rounded-md hover:brightness-150 hover:border-t-4 hover:border-b active:opacity-75 outline-none duration-300 group">
+      <span class="bg-violet-400 shadow-violet-400 absolute -top-[100%] left-0 inline-flex w-60 h-[3px] rounded-md opacity-50 group-hover:top-[150%] duration-500 shadow-[0_0_10px_10px_rgba(0,0,0,0.3)]"></span>
+      Agende sua consulta
+    </button>
+    
+            <!-- Botão mobile -->
+            <button id="menu-btn"
+            class="md:hidden p-2 rounded-lg text-violet-600 hover:text-white hover:bg-violet-600 transition">
+                ☰
+            </button>
+    
+        </div>
+    
+        <!-- MENU MOBILE -->
+        <div id="mobile-menu" class="hidden md:hidden px-6 pb-4  rounded-2xl mt-2">
+               <div class="backdrop-blur-xl   "></div>
+                <a href="#" class="block text-white hover:text-violet-400 transform hover:scale-110 hover:-translate-y-1 transition rounded border-b border-r">Início</a>
+                <a href="#" class="block text-white hover:text-violet-400 transform hover:scale-110 hover:-translate-y-1 transition rounded border-b border-r">Sobre</a>
+                <a href="#" class="block text-white hover:text-violet-400 transform hover:scale-110 hover:-translate-y-1 transition rounded border-b border-r">Serviços</a>
+                <a href="#" class="block text-white hover:text-violet-400 transform hover:scale-110 hover:-translate-y-1 transition rounded border-b border-r">Contato</a>
+        </div>
+    
+    </nav>
+</header>
+
+<main>
+
+<div class="fixed right-5 bottom-10 pb-4 flex flex-col gap-3 z-50">
+
+  <a
+    href="https://api.whatsapp.com/send?phone=337776655"
+    target="_blank"
+    rel="noopener noreferrer"
+    class="flex items-center justify-center w-12 h-12 xs:w-10 xs:h-10 bg-green-500 text-white rounded-full shadow-lg transition-transform hover:scale-110"
+  >
+    <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+      <path d="M20.52 3.48A11.92 11.92 0 0 0 12 0C5.37 0 0 5.37 0 12c0 2.11.55 4.12 1.6 5.91L0 24l6.27-1.62A11.93 11.93 0 0 0 12 24c6.63 0 12-5.37 12-12 0-3.19-1.24-6.18-3.48-8.52zM12 22a9.93 9.93 0 0 1-5.1-1.39l-.36-.21-3.72.96.99-3.63-.24-.37A9.93 9.93 0 0 1 2 12c0-5.52 4.48-10 10-10s10 4.48 10 10-4.48 10-10 10zm5.27-7.05c-.29-.14-1.72-.84-1.98-.94-.27-.1-.47-.14-.66.14-.2.29-.76.94-.93 1.13-.17.2-.34.22-.63.07-.29-.14-1.24-.46-2.37-1.47a8.77 8.77 0 0 1-1.63-2.03c-.17-.29-.02-.45.13-.59.13-.13.29-.34.43-.51.14-.17.2-.29.29-.48.1-.2.05-.37-.02-.51-.07-.14-.66-1.59-.9-2.18-.24-.57-.49-.49-.66-.5h-.56c-.2 0-.52.07-.8.37-.29.29-1.04 1.02-1.04 2.48 0 1.45 1.06 2.85 1.2 3.05.14.2 2.1 3.21 5.09 4.5.71.31 1.26.5 1.69.64.71.22 1.36.19 1.87.12.57-.08 1.72-.7 1.96-1.37.24-.67.24-1.24.17-1.37-.07-.14-.26-.2-.55-.34z" />
+    </svg>
+  </a>
+
+ 
+</div>
+
+    <!-- HERO -->
+    <section class="h-screen bg-[url('assets/frame1/dentista-full-screen.png')] bg-cover flex items-center justify-center ">
+    
+        <!-- overlay -->
+        <div class="absolute inset-0  bg-white/10 backdrop-blur-lg   "></div>
+    
+        <!-- conteúdo -->
+        <div class="relative text-center text-violet-600 px-4 ">
+            <h1 class="text-4xl md:text-6xl font-bold">
+                Seu sorriso perfeito começa <br>na </nav><span class=" transition duration-300 text-5xl sm:text-7xl text-white hover:text-violet-700">Bella Denting</span>
+            </h1>
+    
+            <p class="mt-4 text-xl0 text-gray-500">
+                Estética dental moderna e profissional
+            </p>
+    
+    
+    <button class=" mt-10 bg-violet-950 text-white border border-violet-400 border-b-4 font-medium overflow-hidden relative px-4 py-2 rounded-md hover:brightness-150 hover:border-t-4 hover:border-b active:opacity-75 outline-none duration-300 group">
+      <span class="bg-violet-400 shadow-violet-400 absolute -top-[150%] left-0 inline-flex w-80 h-[5px] rounded-md opacity-50 group-hover:top-[150%] duration-500 shadow-[0_0_10px_10px_rgba(0,0,0,0.3)]"></span>
+      Agende sua consulta
+    </button>
+        </div>
+    
+    </section>
+
+
+
+
+
+<section class="pt-10 overflow-hidden bg-white md:mt-10 sm:pt-16 2xl:pt-16">
+    <div class="px-4 mx-auto sm:px-6 lg:px-8 max-w-7xl">
+        <div class="grid items-center grid-cols-1 md:grid-cols-2">
+
+            <div>
+                <h2 class="text-3xl font-bold leading-tight text-violet-400 sm:text-4xl lg:text-5xl">minha missão
+                </h2>
+                <p class="max-w-lg mt-3 text-xl leading-relaxed text-gray-600  md:mt-8">
+                    Olá! Eu sou a Dra. Ana Clara, especialista em estética dental, apaixonada por transformar sorrisos e elevar a autoestima dos meus pacientes.
+
+Acredito que um sorriso bonito vai muito além da estética — ele transmite confiança, bem-estar e qualidade de vida. Por isso, trabalho com técnicas modernas e um atendimento humanizado, sempre buscando entender as necessidades de cada pessoa que entra no consultório.
+
+Minha missão é oferecer tratamentos seguros, personalizados e com resultados naturais, para que você se sinta confortável e feliz ao sorrir.
+
+Será um prazer cuidar do seu sorriso!
+                </p>
+
+                <p class="mt-4 text-xl text-gray-600 0 md:mt-8">
+                    <span class="relative inline-block">
+                        <span class="absolute inline-block w-full bottom-0.5 h-2 bg-yellow-300 dark:bg-gray-900"></span>
+                   
+                    </span>
+                    <br class="block sm:hidden" /> quer me conhecer mais? entre em contato 
+                </p> 
+            </div>
+
+            <div class="relative">
+                <img class="relative w-full xl:max-w-lg xl:mx-auto 2xl:origin-bottom 2xl:scale-110" src="assets/frame1/dentista-sem-fundo.png" alt="" />
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+
+
+        
+
+
+
+
+</main>
+
+<!-- SCRIPT -->
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+    const btn = document.getElementById("menu-btn");
+    const menu = document.getElementById("mobile-menu");
+
+    btn.addEventListener("click", function () {
+        menu.classList.toggle("hidden");
+    });
+});
+</script>
+
+</body>
+</html>
